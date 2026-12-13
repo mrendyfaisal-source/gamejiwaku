@@ -295,11 +295,17 @@
       .donate-card .btn-wrap { padding-top: 1.25rem; margin-top: auto; }
 
       footer {
-        margin-top: 3.5rem; border-top: 1px solid var(--border); padding: 1.25rem 0 2rem;
+        margin-top: 3.5rem; border-top: 1px solid var(--border);
+        /* Ruang bawah ekstra + safe-area iPhone agar baris terakhir footer
+           tidak tertutup toolbar Safari / home indicator saat scroll mentok. */
+        padding: 1.25rem 0 calc(2.5rem + env(safe-area-inset-bottom, 0px));
         font-size: 0.8125rem; line-height: 1.65; color: var(--dim);
+        overflow-wrap: break-word;
       }
+      footer p { margin: 0; }
+      footer p + p { margin-top: 0.5rem; }
       footer .foot-brand { font-weight: 800; color: var(--text); font-size: 0.9375rem; }
-      footer a { text-decoration: underline; }
+      footer a { text-decoration: underline; overflow-wrap: anywhere; }
     </style>
   </head>
   <body>
