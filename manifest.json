@@ -1,0 +1,18 @@
+{
+ "name": "GameJiwaku",
+ "short_name": "GameJiwaku",
+ "lang": "id",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#312e81",
+ "theme_color": "#312e81",
+ "icons": [
+  {
+   "src": "https://drive.google.com/uc?export=download&id=1J4Lu8xuuEE253aQptU9V_fUOE12ObPdm",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
